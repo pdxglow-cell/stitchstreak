@@ -3,21 +3,218 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StitchStreak</title>
+    <title>StitchStreak — Cross Stitch Tracker for iOS</title>
+    <meta name="description" content="Track your cross stitch projects, build streaks, and earn achievements. The app for number-obsessed stitchers.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
-        h1 { color: #1a1a2e; }
-        a { color: #7b2d8e; }
-        .nav { margin: 20px 0; }
-        .nav a { margin-right: 20px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: #1a1a2e;
+            background: #faf8ff;
+            line-height: 1.6;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #7b2d8e 0%, #c77dba 50%, #e8a0bf 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 20px 60px;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+        .hero .tagline {
+            font-size: 1.3em;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        .hero .cta {
+            display: inline-block;
+            background: white;
+            color: #7b2d8e;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1em;
+            transition: transform 0.2s;
+        }
+        .hero .cta:hover { transform: scale(1.05); }
+        .hero .price {
+            margin-top: 12px;
+            font-size: 0.95em;
+            opacity: 0.85;
+        }
+
+        /* Screenshots */
+        .screenshots {
+            text-align: center;
+            padding: 60px 20px;
+            background: white;
+        }
+        .screenshots h2 {
+            font-size: 2em;
+            margin-bottom: 40px;
+            color: #7b2d8e;
+        }
+        .screenshot-row {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .screenshot-row img {
+            width: 240px;
+            border-radius: 24px;
+            box-shadow: 0 10px 40px rgba(123, 45, 142, 0.2);
+        }
+
+        /* Features */
+        .features {
+            padding: 80px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .features h2 {
+            font-size: 2em;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #7b2d8e;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .feature {
+            text-align: center;
+        }
+        .feature .emoji {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .feature h3 {
+            font-size: 1.2em;
+            margin-bottom: 8px;
+            color: #1a1a2e;
+        }
+        .feature p {
+            color: #555;
+            font-size: 0.95em;
+        }
+
+        /* No Subscription Banner */
+        .no-sub {
+            background: linear-gradient(135deg, #2d1b4e, #4a2d6e);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .no-sub h2 {
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+        .no-sub p {
+            font-size: 1.1em;
+            opacity: 0.85;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #888;
+            font-size: 0.9em;
+        }
+        footer a {
+            color: #7b2d8e;
+            text-decoration: none;
+        }
+        footer a:hover { text-decoration: underline; }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2.2em; }
+            .hero .tagline { font-size: 1.1em; }
+            .screenshot-row img { width: 160px; }
+            .feature-grid { grid-template-columns: 1fr; gap: 30px; }
+        }
     </style>
 </head>
 <body>
-    <h1>🧵 StitchStreak</h1>
-    <p>Track your cross stitch projects, build streaks, and earn achievements.</p>
-    <div class="nav">
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="mailto:julies1985@icloud.com">Support</a>
-    </div>
+
+    <section class="hero">
+        <h1>🧵 StitchStreak</h1>
+        <p class="tagline">The cross stitch tracker for number-obsessed stitchers</p>
+        <a href="#" class="cta">Download on the App Store</a>
+        <p class="price">$4.99 · One-time purchase · No subscriptions</p>
+    </section>
+
+    <section class="screenshots">
+        <h2>See it in action</h2>
+        <div class="screenshot-row">
+            <img src="screenshot1.png" alt="StitchStreak home screen showing XP level and badges">
+            <img src="screenshot2.png" alt="WIP projects with progress tracking">
+            <img src="screenshot3.png" alt="Achievement badges collection">
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>Everything you need to track your stitching</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <div class="emoji">📊</div>
+                <h3>Track Your WIPs</h3>
+                <p>Add projects with stitch counts, fabric size, and cover photos. Watch progress rings fill up as you stitch.</p>
+            </div>
+            <div class="feature">
+                <div class="emoji">🔥</div>
+                <h3>Build Streaks</h3>
+                <p>Log daily stitching sessions and build streaks. Like Duolingo, but for cross stitch.</p>
+            </div>
+            <div class="feature">
+                <div class="emoji">🏆</div>
+                <h3>Earn 40+ Badges</h3>
+                <p>From "First Stitch" to "Million Club" — unlock achievements for milestones, speed records, and more.</p>
+            </div>
+            <div class="feature">
+                <div class="emoji">🧮</div>
+                <h3>Stats Dashboard</h3>
+                <p>Total lifetime stitches, averages, estimated completion dates, and progress percentages down to the decimal.</p>
+            </div>
+            <div class="feature">
+                <div class="emoji">🎉</div>
+                <h3>Celebrate Finishes</h3>
+                <p>Your Wall of Finishes showcases every completed project with confetti celebrations.</p>
+            </div>
+            <div class="feature">
+                <div class="emoji">⚡</div>
+                <h3>Quick Logging</h3>
+                <p>Log stitches in seconds. Track time, count, and watch your XP grow with every session.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="no-sub">
+        <h2>No subscriptions. Ever. 🙅‍♀️</h2>
+        <p>$4.99 once. All features. Forever. We hate subscriptions too.</p>
+    </section>
+
+    <footer>
+        <p>
+            Made with 🧵 by a fellow cross stitcher
+            <br><br>
+            <a href="privacy-policy.html">Privacy Policy</a> · 
+            <a href="mailto:julies1985@icloud.com">Contact & Support</a>
+        </p>
+        <p style="margin-top: 16px;">© 2026 Julie Ann Sterrett</p>
+    </footer>
+
 </body>
 </html>
